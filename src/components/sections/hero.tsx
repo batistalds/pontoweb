@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, ShieldCheck, Sparkles, Star } from "lucide-react";
+import { ArrowRight, ShieldCheck, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Hero() {
@@ -69,10 +69,6 @@ export function Hero() {
 
           <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/10 pt-8">
             <div className="flex items-center gap-2 text-sm text-white/80">
-              <Star className="size-4 fill-cta text-cta" />
-              {t("trust.rating")}
-            </div>
-            <div className="flex items-center gap-2 text-sm text-white/80">
               <ShieldCheck className="size-4 text-cta" />
               {t("trust.noLockIn")}
             </div>
@@ -135,21 +131,6 @@ function DashboardMockup() {
               ))}
             </div>
           </div>
-        </div>
-      </motion.div>
-
-      <motion.div
-        initial={{ opacity: 0, x: 20, y: 10 }}
-        animate={{ opacity: 1, x: 0, y: 0 }}
-        transition={{ duration: 0.6, delay: 0.6 }}
-        className="absolute -right-6 -top-6 hidden items-center gap-2 rounded-2xl bg-white p-3 shadow-xl sm:flex"
-      >
-        <span className="flex size-9 items-center justify-center rounded-full bg-emerald-100 text-emerald-600">
-          <Star className="size-4 fill-current" />
-        </span>
-        <div className="pr-1">
-          <p className="text-sm font-bold leading-none text-foreground">4.9/5</p>
-          <p className="text-[11px] text-muted-foreground">clientes</p>
         </div>
       </motion.div>
     </div>
