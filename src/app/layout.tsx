@@ -15,9 +15,9 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  title: "Site49 — Sites profissionais a partir de 49€/mês",
+  title: "PontoWeb — Sites profissionais a partir de R$ 79/mês",
   description:
-    "A Site49 cria e gere o seu site profissional por uma mensalidade simples, a partir de 49€/mês. Sem grandes investimentos iniciais, sem complicações.",
+    "A PontoWeb cria e cuida do seu site profissional por uma mensalidade simples, a partir de R$ 79/mês. Sem grandes investimentos iniciais, sem complicação.",
 };
 
 export default function RootLayout({
@@ -27,7 +27,7 @@ export default function RootLayout({
 }>) {
   return (
     <html
-      lang="pt-PT"
+      lang="pt-BR"
       className={`${inter.variable} ${sora.variable} h-full antialiased scroll-smooth`}
       suppressHydrationWarning
     >

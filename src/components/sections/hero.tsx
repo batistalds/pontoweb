@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import Link from "next/link";
 import { motion } from "framer-motion";
-import { ArrowRight, ShieldCheck, Sparkles, Star, Users } from "lucide-react";
+import { ArrowRight, ShieldCheck, Sparkles, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Hero() {
@@ -68,10 +68,6 @@ export function Hero() {
           </div>
 
           <div className="mt-12 flex flex-wrap items-center gap-x-8 gap-y-4 border-t border-white/10 pt-8">
-            <div className="flex items-center gap-2 text-sm text-white/80">
-              <Users className="size-4 text-cta" />
-              {t("trust.sites")}
-            </div>
             <div className="flex items-center gap-2 text-sm text-white/80">
               <Star className="size-4 fill-cta text-cta" />
               {t("trust.rating")}

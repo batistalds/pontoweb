@@ -23,7 +23,7 @@ const messagesByLocale: Record<Locale, Record<string, unknown>> = {
   es,
 };
 
-const STORAGE_KEY = "site49-locale";
+const STORAGE_KEY = "pontoweb-locale";
 
 type Listener = () => void;
 

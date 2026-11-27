@@ -1,8 +1,8 @@
-export const locales = ["pt-PT", "pt-BR", "en", "es"] as const;
+export const locales = ["pt-BR", "pt-PT", "en", "es"] as const;
 
 export type Locale = (typeof locales)[number];
 
-export const defaultLocale: Locale = "pt-PT";
+export const defaultLocale: Locale = "pt-BR";
 
 export const localeCountryCode: Record<Locale, "PT" | "BR" | "GB" | "ES"> = {
   "pt-PT": "PT",

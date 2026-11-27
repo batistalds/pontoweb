@@ -9,10 +9,10 @@ export function Logo({ className, light }: { className?: string; light?: boolean
           light && "bg-white text-navy",
         )}
       >
-        S
+        P
       </span>
       <span className={cn("text-lg font-bold tracking-tight text-foreground", light && "text-white")}>
-        Site<span className="text-cta">49</span>
+        Ponto<span className="text-cta">Web</span>
       </span>
     </span>
   );

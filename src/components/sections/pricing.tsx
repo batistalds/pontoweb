@@ -125,14 +125,14 @@ function PlanCard({
               isRecommended ? "text-white" : "text-foreground",
             )}
           >
-            {displayPrice}€
+            R$ {displayPrice}
           </span>
           <span className={cn("text-sm", isRecommended ? "text-white/60" : "text-muted-foreground")}>
             {t("perMonth")}
           </span>
         </div>
         <p className={cn("mt-1 h-4 text-xs", isRecommended ? "text-white/50" : "text-muted-foreground/80")}>
-          {annual ? t("billedAnnually", { price: `${priceAnnual}€` }) : " "}
+          {annual ? t("billedAnnually", { price: `R$ ${priceAnnual}` }) : " "}
         </p>
 
         <ul className="mt-6 flex-1 space-y-3">

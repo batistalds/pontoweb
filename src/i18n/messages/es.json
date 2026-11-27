@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Site49 — Sitios web profesionales desde 49€/mes",
-    "description": "Site49 crea y gestiona tu sitio web profesional por una cuota mensual sencilla, desde 49€/mes. Diseño, alojamiento, mantenimiento y soporte incluidos."
+    "title": "PontoWeb — Sitios web profesionales desde R$ 79/mes",
+    "description": "PontoWeb crea y gestiona tu sitio web profesional por una cuota mensual sencilla, desde R$ 79/mes. Diseño, alojamiento, mantenimiento y soporte incluidos."
   },
   "nav": {
     "home": "Inicio",
@@ -21,7 +21,7 @@
   "hero": {
     "badge": "Sitios web profesionales, sin complicaciones",
     "titlePrefix": "El sitio web profesional que tu negocio merece,",
-    "titleHighlight": "desde 49€/mes",
+    "titleHighlight": "desde R$ 79/mes",
     "subtitle": "Diseño, alojamiento, mantenimiento y soporte técnico incluidos en una única cuota mensual. Sin grandes inversiones iniciales y sin sorpresas en la factura.",
     "ctaPrimary": "Pedir presupuesto",
     "ctaSecondary": "Ver planes",
@@ -31,11 +31,11 @@
       "noLockIn": "Sin permanencia obligatoria"
     },
     "mockup": {
-      "browserLabel": "panel.site49.es",
+      "browserLabel": "panel.pontoweb.es",
       "kpi1Label": "Visitantes este mes",
       "kpi1Value": "12.480",
       "kpi2Label": "Ventas online",
-      "kpi2Value": "3.214 €",
+      "kpi2Value": "R$ 3.214",
       "kpi3Label": "Tasa de conversión",
       "kpi3Value": "4,8%",
       "chartLabel": "Rendimiento del sitio"
@@ -67,7 +67,7 @@
         "Métricas e indicadores en tiempo real",
         "Diseñado a medida de tu negocio",
         "Acceso seguro desde cualquier dispositivo",
-        "Integración directa con tu sitio Site49"
+        "Integración directa con tu sitio PontoWeb"
       ],
       "note": "Disponible como complemento en cualquier plan, o incluido en el plan Empresarial.",
       "cta": "Saber más",
@@ -87,13 +87,13 @@
     "billedAnnually": "facturado anualmente a {price}",
     "ctaPlan": "Elegir plan",
     "addonTitle": "Dashboard Personalizado",
-    "addonNote": "Disponible como complemento opcional desde 39€/mes en cualquier plan — ya incluido en el plan Empresarial.",
+    "addonNote": "Disponible como complemento opcional desde R$ 69/mes en cualquier plan — ya incluido en el plan Empresarial.",
     "plans": {
       "basic": {
         "name": "Básico",
         "description": "Ideal para empezar con presencia profesional online.",
-        "price": "49",
-        "priceAnnual": "490",
+        "price": "79",
+        "priceAnnual": "790",
         "features": [
           "Hasta 5 páginas",
           "Diseño responsivo",
@@ -107,8 +107,8 @@
       "pro": {
         "name": "Profesional",
         "description": "Para negocios que quieren vender y crecer online.",
-        "price": "89",
-        "priceAnnual": "890",
+        "price": "149",
+        "priceAnnual": "1490",
         "features": [
           "Hasta 12 páginas",
           "Tienda online (hasta 50 productos)",
@@ -123,8 +123,8 @@
       "enterprise": {
         "name": "Empresarial",
         "description": "Solución completa con gestión dedicada.",
-        "price": "149",
-        "priceAnnual": "1490",
+        "price": "249",
+        "priceAnnual": "2490",
         "features": [
           "Páginas ilimitadas",
           "Tienda online ilimitada",
@@ -164,47 +164,51 @@
   "portfolio": {
     "eyebrow": "Portafolio",
     "title": "Sitios web hechos para transmitir confianza",
-    "subtitle": "Algunos ejemplos del tipo de trabajo que creamos para nuestros clientes.",
-    "items": [
-      { "title": "Clínica Dental Sorriso+", "category": "Sitio institucional" },
-      { "title": "Tienda Vera Moda", "category": "Tienda online" },
-      { "title": "Estudio de Arquitectura Linha", "category": "Sitio institucional" },
-      { "title": "Restaurante O Pátio", "category": "Landing page" },
-      { "title": "Asesoría Financiera Prisma", "category": "Sitio institucional" },
-      { "title": "Gimnasio FitCore", "category": "Landing page" }
-    ],
-    "viewProject": "Ver ejemplo"
-  },
-  "testimonials": {
-    "eyebrow": "Testimonios",
-    "title": "Quien trabaja con nosotros, nos recomienda",
-    "subtitle": "La opinión de quienes ya han confiado su negocio a Site49.",
+    "subtitle": "Proyectos reales que hemos creado: tiendas online, sitios para comercios locales y paneles de gestión. Haz clic para ver cada uno en línea.",
     "items": [
       {
-        "name": "Marta Oliveira",
-        "role": "Propietaria, Clínica Sorriso+",
-        "text": "En dos semanas ya teníamos el sitio en marcha y empezamos a recibir citas a través de él. El seguimiento mensual nos da una tranquilidad que no teníamos con la agencia anterior.",
-        "rating": 5
+        "id": "folhinha",
+        "title": "Folhinha Pronta",
+        "category": "Tienda online",
+        "description": "Tienda de actividades infantiles en PDF, con carrito, pago con Pix o tarjeta y descarga automática.",
+        "url": "https://folhinhapronta.pages.dev",
+        "demo": false
       },
       {
-        "name": "Ricardo Almeida",
-        "role": "Fundador, Tienda Vera Moda",
-        "text": "La tienda online superó las expectativas. La cuota mensual es justa y ya no nos preocupamos por alojamiento, seguridad ni actualizaciones.",
-        "rating": 5
+        "id": "clubpet",
+        "title": "Club Pet",
+        "category": "Sitio para pet shop",
+        "description": "Baño y peluquería canina en el centro de Cachoeiro de Itapemirim: servicios, horarios, mapa y reservas por WhatsApp.",
+        "url": "https://club-pet.pages.dev",
+        "demo": false
       },
       {
-        "name": "Sofia Baptista",
-        "role": "Directora, Asesoría Prisma",
-        "text": "El dashboard personalizado cambió la forma en que seguimos a nuestros clientes. Todo en un único panel, simple y claro.",
-        "rating": 5
+        "id": "toncheff",
+        "title": "PetShop Toncheff",
+        "category": "Sitio para pet shop",
+        "description": "Baño y peluquería canina en Sumaré, Cachoeiro: servicios, paquetes, reseñas de Google y contacto por WhatsApp.",
+        "url": "https://toncheff.batistalds.workers.dev",
+        "demo": false
       },
       {
-        "name": "Tiago Ferreira",
-        "role": "Chef y propietario, Restaurante O Pátio",
-        "text": "Sin ninguna experiencia en tecnología, el equipo de Site49 se encargó de todo. Hoy nuestro sitio web es la carta de presentación del restaurante.",
-        "rating": 5
+        "id": "nexus",
+        "title": "Nexus BI",
+        "category": "Sitio institucional",
+        "description": "Portal de una empresa de inteligencia de negocios para la industria, con área de acceso para clientes.",
+        "url": "https://nexusbi-portal.vercel.app",
+        "demo": true
+      },
+      {
+        "id": "stone",
+        "title": "Panel Stone Soluções",
+        "category": "Sistema de gestión",
+        "description": "Panel de ventas, inventario y finanzas para una empresa del sector de rocas ornamentales.",
+        "url": "https://stone-dashboard-omega.vercel.app/vendas",
+        "demo": true
       }
-    ]
+    ],
+    "viewProject": "Ver sitio",
+    "demoBadge": "Proyecto conceptual"
   },
   "faq": {
     "eyebrow": "Preguntas frecuentes",
@@ -258,18 +262,18 @@
     "info": {
       "title": "Contacto directo",
       "whatsappCta": "Haz clic aquí para hablar con nosotros",
-      "whatsappMessage": "¡Hola! Me gustaría pedir un presupuesto para un sitio web de Site49.",
+      "whatsappMessage": "¡Hola! Me gustaría pedir un presupuesto para un sitio web de PontoWeb.",
       "hours": "Lunes a viernes, 9h–18h"
     }
   },
   "footer": {
-    "description": "Sitios web profesionales por una cuota mensual sencilla, desde 49€/mes. Sin grandes inversiones, sin complicaciones.",
+    "description": "Sitios web profesionales por una cuota mensual sencilla, desde R$ 79/mes. Sin grandes inversiones, sin complicaciones.",
     "quickLinksTitle": "Enlaces rápidos",
     "legalTitle": "Legal",
     "privacy": "Política de Privacidad",
     "terms": "Términos y Condiciones",
     "cookies": "Política de Cookies",
     "socialTitle": "Síguenos",
-    "rights": "© {year} Site49. Todos los derechos reservados."
+    "rights": "© {year} PontoWeb. Todos los derechos reservados."
   }
 }

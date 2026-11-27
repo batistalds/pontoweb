@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Site49 — Professional websites from €49/month",
-    "description": "Site49 builds and manages your professional website for one simple monthly fee, starting at €49/month. Design, hosting, maintenance and support included."
+    "title": "PontoWeb — Professional websites from R$ 79/month",
+    "description": "PontoWeb builds and manages your professional website for one simple monthly fee, starting at R$ 79/month. Design, hosting, maintenance and support included."
   },
   "nav": {
     "home": "Home",
@@ -21,7 +21,7 @@
   "hero": {
     "badge": "Professional websites, made simple",
     "titlePrefix": "The professional website your business deserves,",
-    "titleHighlight": "from €49/month",
+    "titleHighlight": "from R$ 79/month",
     "subtitle": "Design, hosting, maintenance and technical support, all included in one simple monthly fee. No big upfront investment, no surprises on your bill.",
     "ctaPrimary": "Get a quote",
     "ctaSecondary": "View plans",
@@ -31,11 +31,11 @@
       "noLockIn": "No long-term contract"
     },
     "mockup": {
-      "browserLabel": "dashboard.site49.com",
+      "browserLabel": "dashboard.pontoweb.com",
       "kpi1Label": "Visitors this month",
       "kpi1Value": "12,480",
       "kpi2Label": "Online sales",
-      "kpi2Value": "€3,214",
+      "kpi2Value": "R$ 3,214",
       "kpi3Label": "Conversion rate",
       "kpi3Value": "4.8%",
       "chartLabel": "Website performance"
@@ -67,7 +67,7 @@
         "Real-time metrics and KPIs",
         "Built around your specific business",
         "Secure access from any device",
-        "Direct integration with your Site49 website"
+        "Direct integration with your PontoWeb website"
       ],
       "note": "Available as an add-on to any website plan, or included with the Enterprise plan.",
       "cta": "Learn more",
@@ -87,13 +87,13 @@
     "billedAnnually": "billed annually at {price}",
     "ctaPlan": "Choose plan",
     "addonTitle": "Custom Dashboard",
-    "addonNote": "Available as an optional add-on from €39/month on any plan — already included with the Enterprise plan.",
+    "addonNote": "Available as an optional add-on from R$ 69/month on any plan — already included with the Enterprise plan.",
     "plans": {
       "basic": {
         "name": "Basic",
         "description": "Perfect for starting your professional online presence.",
-        "price": "49",
-        "priceAnnual": "490",
+        "price": "79",
+        "priceAnnual": "790",
         "features": [
           "Up to 5 pages",
           "Responsive design",
@@ -107,8 +107,8 @@
       "pro": {
         "name": "Professional",
         "description": "For businesses ready to sell and grow online.",
-        "price": "89",
-        "priceAnnual": "890",
+        "price": "149",
+        "priceAnnual": "1490",
         "features": [
           "Up to 12 pages",
           "Online store (up to 50 products)",
@@ -123,8 +123,8 @@
       "enterprise": {
         "name": "Enterprise",
         "description": "A complete solution with dedicated management.",
-        "price": "149",
-        "priceAnnual": "1490",
+        "price": "249",
+        "priceAnnual": "2490",
         "features": [
           "Unlimited pages",
           "Unlimited online store",
@@ -164,47 +164,51 @@
   "portfolio": {
     "eyebrow": "Portfolio",
     "title": "Websites built to inspire trust",
-    "subtitle": "A few examples of the kind of work we create for our clients.",
-    "items": [
-      { "title": "Sorriso+ Dental Clinic", "category": "Business website" },
-      { "title": "Vera Moda Store", "category": "Online store" },
-      { "title": "Linha Architecture Studio", "category": "Business website" },
-      { "title": "O Pátio Restaurant", "category": "Landing page" },
-      { "title": "Prisma Financial Advisors", "category": "Business website" },
-      { "title": "FitCore Gym", "category": "Landing page" }
-    ],
-    "viewProject": "View example"
-  },
-  "testimonials": {
-    "eyebrow": "Testimonials",
-    "title": "Our clients recommend us",
-    "subtitle": "What people who've trusted their business to Site49 have to say.",
+    "subtitle": "Real projects we've built: online stores, websites for local businesses and management dashboards. Click to see each one live.",
     "items": [
       {
-        "name": "Marta Oliveira",
-        "role": "Owner, Sorriso+ Clinic",
-        "text": "Our website was live in two weeks and we were already getting bookings through it. The monthly support gives us a peace of mind we never had with our previous agency.",
-        "rating": 5
+        "id": "folhinha",
+        "title": "Folhinha Pronta",
+        "category": "Online store",
+        "description": "Store for printable kids' activities in PDF, with cart, Pix or card payment and instant download.",
+        "url": "https://folhinhapronta.pages.dev",
+        "demo": false
       },
       {
-        "name": "Ricardo Almeida",
-        "role": "Founder, Vera Moda Store",
-        "text": "Our online store exceeded expectations. The monthly fee is fair, and we never worry about hosting, security or updates anymore.",
-        "rating": 5
+        "id": "clubpet",
+        "title": "Club Pet",
+        "category": "Pet shop website",
+        "description": "Grooming salon in downtown Cachoeiro de Itapemirim: services, opening hours, map and WhatsApp booking.",
+        "url": "https://club-pet.pages.dev",
+        "demo": false
       },
       {
-        "name": "Sofia Baptista",
-        "role": "Director, Prisma Advisors",
-        "text": "The custom dashboard changed the way we track our clients. Everything in one panel, simple and clear.",
-        "rating": 5
+        "id": "toncheff",
+        "title": "PetShop Toncheff",
+        "category": "Pet shop website",
+        "description": "Grooming salon in Sumaré, Cachoeiro: services, packages, Google reviews and WhatsApp contact.",
+        "url": "https://toncheff.batistalds.workers.dev",
+        "demo": false
       },
       {
-        "name": "Tiago Ferreira",
-        "role": "Chef and owner, O Pátio Restaurant",
-        "text": "With zero tech experience, the Site49 team handled everything. Our website is now the restaurant's calling card.",
-        "rating": 5
+        "id": "nexus",
+        "title": "Nexus BI",
+        "category": "Corporate website",
+        "description": "Website for a business intelligence company serving industry, with a client login area.",
+        "url": "https://nexusbi-portal.vercel.app",
+        "demo": true
+      },
+      {
+        "id": "stone",
+        "title": "Stone Soluções Dashboard",
+        "category": "Management system",
+        "description": "Sales, inventory and finance dashboard for an ornamental stone company.",
+        "url": "https://stone-dashboard-omega.vercel.app/vendas",
+        "demo": true
       }
-    ]
+    ],
+    "viewProject": "View site",
+    "demoBadge": "Concept project"
   },
   "faq": {
     "eyebrow": "FAQ",
@@ -258,18 +262,18 @@
     "info": {
       "title": "Direct contact",
       "whatsappCta": "Click here to chat with us",
-      "whatsappMessage": "Hi! I'd like to request a quote for a Site49 website.",
+      "whatsappMessage": "Hi! I'd like to request a quote for a PontoWeb website.",
       "hours": "Monday to Friday, 9am–6pm"
     }
   },
   "footer": {
-    "description": "Professional websites for one simple monthly fee, starting at €49/month. No big investments, no hassle.",
+    "description": "Professional websites for one simple monthly fee, starting at R$ 79/month. No big investments, no hassle.",
     "quickLinksTitle": "Quick links",
     "legalTitle": "Legal",
     "privacy": "Privacy Policy",
     "terms": "Terms & Conditions",
     "cookies": "Cookie Policy",
     "socialTitle": "Follow us",
-    "rights": "© {year} Site49. All rights reserved."
+    "rights": "© {year} PontoWeb. All rights reserved."
   }
 }

@@ -5,7 +5,6 @@ import { Services } from "@/components/sections/services";
 import { Pricing } from "@/components/sections/pricing";
 import { HowItWorks } from "@/components/sections/how-it-works";
 import { Portfolio } from "@/components/sections/portfolio";
-import { Testimonials } from "@/components/sections/testimonials";
 import { Faq } from "@/components/sections/faq";
 import { Contact } from "@/components/sections/contact";
 
@@ -19,7 +18,6 @@ export default function Home() {
         <Pricing />
         <HowItWorks />
         <Portfolio />
-        <Testimonials />
         <Faq />
         <Contact />
       </main>
